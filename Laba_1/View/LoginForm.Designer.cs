@@ -79,11 +79,13 @@
             Login.Name = "Login";
             Login.Size = new Size(94, 23);
             Login.TabIndex = 4;
+           
             // 
             // Password
             // 
             Password.Location = new Point(490, 205);
             Password.Name = "Password";
+            Password.PasswordChar = '*';
             Password.Size = new Size(94, 23);
             Password.TabIndex = 5;
             // 

@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Laba_1
+namespace Laba_1.Model
 {
     internal class Admin: User
     {
@@ -14,6 +14,5 @@ namespace Laba_1
             Role = UserRole.Admin;
         }
     }
-    
-    
+
 }
